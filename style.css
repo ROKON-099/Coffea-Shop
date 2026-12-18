@@ -1,0 +1,104 @@
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Shared Background Wrapper */
+    .hero-wrapper {
+      background-image: url('/images/hero.png');
+      background-size: cover;
+      background-position: center right;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+    }
+
+    /* Brand Logo */
+    .navbar-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+      color: #ffffff !important;
+    }
+
+    /* Nav Links */
+    .navbar-nav .nav-link {
+      font-size: 12px !important;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: rgba(255, 255, 255, 0.85) !important;
+      padding: 4px 10px !important;
+      transition: all 0.2s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #ffffff !important;
+    }
+
+    /* Circle Search Icon Button */
+    .search-bar {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #fff;
+      border-radius: 50%;
+      padding: 2.5px;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .search-bar:hover {
+      transform: scale(1.06);
+    }
+
+    .fa-magnifying-glass {
+      color: #000000;
+      font-size: 13px;
+    }
+
+    /* Hero Text Section */
+    .hero-subtitle {
+      font-size: 12px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #e0e0e0;
+      font-weight: 400;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size:32px;
+      line-height: 1.15;
+      font-weight: bold;
+      color: #ffffff;
+    }
+
+    .hero-desc {
+      font-size: 12px;
+      line-height: 1.2;
+      color: #cccccc;
+      max-width: 400px;
+    }
+
+    /* Pill Order Now Button */
+    .btn-order {
+      background-color: #ffffff;
+      color: #1a1a1a;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 32px;
+      border-radius: 50px;
+      border: 1px solid #ffffff;
+      transition: all 0.3s ease;
+    }
+
+    .btn-order:hover {
+      background-color: transparent;
+      color: #ffffff;
+    }
